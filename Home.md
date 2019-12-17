@@ -2,7 +2,7 @@
 
 Encadré par Monsieur Gaëtan REY  
 
-Réalisé par les étudiant d’IAM - SI5 : 
+Réalisé par les étudiant d’IAM - SI5 :    
 Camille LE ROUX   
 Sébastien POSCA  
 Quentin MOREAU   
